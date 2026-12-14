@@ -50,16 +50,10 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 ---
 
 ## Design Specifications
+<img width="941" height="587" alt="image" src="https://github.com/user-attachments/assets/85097a48-22e2-4d40-b1f1-9dd33f95cc3f" />
 
-| Parameter | Value |
-|---|---|
-| Operating frequency (f) | ______ GHz |
-| Wavelength, λ = c/f | ______ mm |
-| Dipole length, L = λ/2 | ______ mm |
-| Arm length, L/2 | ______ mm |
-| Conductor radius | ______ mm |
-| Feed gap | ______ mm |
-| Substrate / boundary | Radiation box (λ/4 air-buffer on all sides) |
+
+
 
 ---
 
@@ -91,20 +85,15 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ## Observations
 
-*(Include your own table / plots relevant to the experiment.)*
+<img width="457" height="372" alt="image" src="https://github.com/user-attachments/assets/1f34cedb-d06a-4796-b030-dca6693dbd53" />
+
 
 
 ### Graphs
 
-* S11 vs frequency
-*(Include your own graph)*
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/31124622-9515-48cc-ac70-1b27d2965ea9" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/44eb420e-db50-4d90-8e4c-b68e34864d7b" />
 
-* VSWR vs frequency
-*(Include your own graph)*
-
-* 2-D E-plane and H-plane radiation patterns
-*(Include your own graph)*
----
 
 ## Precautions
 
@@ -115,14 +104,14 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ## Result
  
-Resonant Frequency = GHz  
+Resonant Frequency = 2.4 GHz  
 
-Return loss = dB
+Return loss = -18 dB
 
-VSWR = 
+VSWR = 1.28
 
-Gain = 
+Gain = 2.1dBi
 
 ## Conclusion
 
-A half-wave dipole antenna was designed and simulated at ______ GHz using Ansys HFSS.
+A half-wave dipole antenna was designed and simulated at 2.4 GHz using Ansys HFSS.
